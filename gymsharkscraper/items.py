@@ -1,13 +1,17 @@
-# Define here the models for your scraped items
-#
-# See documentation in:
-# https://docs.scrapy.org/en/latest/topics/items.html
-
-from dataclasses import dataclass
+import scrapy
 
 
-@dataclass
-class GymsharkscraperItem:
-    # define the fields for your item here like:
-    # name: str | None = None
-    pass
+class ProductItem(scrapy.Item):
+    name = scrapy.Field()
+    color = scrapy.Field()
+    type = scrapy.Field()
+    department = scrapy.Field()
+    section = scrapy.Field()
+    category = scrapy.Field()
+    product_type = scrapy.Field()
+    price = scrapy.Field()
+    discount = scrapy.Field()
+    gender = scrapy.Field()
+    sku = scrapy.Field()
+    description = scrapy.Field()
+    url = scrapy.Field()
